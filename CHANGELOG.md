@@ -1,5 +1,10 @@
 # CV revision history
 
+## 2026-12-07 — ICROS elected council service
+
+- Added Elected Council Member, 17th Council of the Institute of Control, Robotics and Systems (ICROS), for 2027–2028, based on the appointment request and signed acceptance form dated December 7, 2026.
+- Synchronized the academic service source with the website and regenerated the CV PDF and README. No unrelated biographical facts were reverified.
+
 ## 2026-11-27
 
 - Added the upcoming invited talk at the 2027 KSME Physical AI Workshop on February 2, with the title TBA, based on the invitation and acceptance correspondence dated November 27, 2026.
