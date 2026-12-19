@@ -1,5 +1,9 @@
 # CV revision history
 
+## 2026-12-19 — website service synchronization
+
+- Synchronized academic service and reviewer records from website commit `345d66a937a9`; rebuilt CV PDF and README.
+
 ## 2026-12-07 — ICROS elected council service
 
 - Added Elected Council Member, 17th Council of the Institute of Control, Robotics and Systems (ICROS), for 2027–2028, based on the appointment request and signed acceptance form dated December 7, 2026.
