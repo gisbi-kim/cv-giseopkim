@@ -23,8 +23,8 @@ Leader/Director, [Autonomy and Perceptual Robotics Lab (APRL)](https://aprl.dgis
 
 **Research directions.**
 
-- **Spatial intelligence for navigation:** SLAM 2.0 for the Robot Web era; neural map representations; human-robot interactive visual-language navigation; long-term and multi-robot autonomy.
-- **Embodied reasoning and world models:** Reasoning for robots; generative AI for mobile robot navigation; memory-augmented spatial intelligence; robot world models.
+- **Spatial Intelligence for Autonomous Robot Navigation:** SLAM 2.0 for Robot Web era; Neural map representations; Human-robot interactive navigation.
+- **Agentic Embodied Reasoning and Robot World Models:** Agentic reasoning and runtime harnessing for robots; Generative AI for mobile robot navigation; Robot world models for long-horizon autonomy.
 
 **Research profile.** Robotics researcher working at the intersection of simultaneous localization and mapping (SLAM), spatial and physical AI, 3D perception, sensor fusion, long-term autonomy, and visual-language robot navigation. Current research investigates memory-augmented spatial intelligence, shared robot experience, embodied reasoning, and robot world models for robust real-world navigation.
 

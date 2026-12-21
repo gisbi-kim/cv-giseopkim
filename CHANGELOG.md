@@ -1,7 +1,8 @@
 # CV revision history
 
-## 2026-12-21 - Student advising
+## 2026-12-21 - Research directions and student advising
 
+- Updated both research directions and all six topics to match [APRL Research](https://team-aprl.github.io/research.html).
 - Linked Beomsu Kim to the Google Scholar profile listed on the [APRL team page](https://team-aprl.github.io/team.html).
 
 ## 2026-12-19 — website service synchronization
