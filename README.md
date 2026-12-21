@@ -9,7 +9,7 @@ Leader/Director, [Autonomy and Perceptual Robotics Lab (APRL)](https://aprl.dgis
 
 [**Download the PDF CV →**](main.pdf) · [Personal Website](https://gisbi-kim.github.io/) · [Lab Website](https://aprl.dgist.ac.kr) · [Lab YouTube](https://www.youtube.com/@APRL-DGIST) · [Google Scholar](https://scholar.google.com/citations?user=9mKOLX8AAAAJ) · [Email](mailto:gsk@dgist.ac.kr)
 
-> **Last updated: 2026-12-19 (Asia/Seoul)**
+> **Last updated: 2026-12-21 (Asia/Seoul)**
 >
 > PDF and Markdown share one source and revision date. Publications include journal articles, regular conference papers, book chapters, archival domestic papers, and dissertations and theses. Preprints and non-archival papers are excluded; workshop awards and organizing roles remain in their respective sections.
 
@@ -176,7 +176,7 @@ Leader/Director, [Autonomy and Perceptual Robotics Lab (APRL)](https://aprl.dgis
 | 🏫 **DGIST** | **[Yumin Lee](https://scholar.google.com/citations?user=ekS5bSIAAAAJ&hl=en)** | M.S. | Fall 2025–present |
 | 🏫 **DGIST** | **[Hyoseok Ju](https://scholar.google.com/citations?hl=en&user=aYXHS9oAAAAJ&view_op=list_works)** | Integrated M.S./Ph.D. | Fall 2025–present |
 | 🏫 **DGIST** | **[Doyeon Kim](https://scholar.google.com/citations?user=W9zGnr0AAAAJ&hl=en)** | Ph.D. | Spring 2026–present |
-| 🏫 **DGIST** | **Beomsu Kim** | M.S. | Spring 2026–present |
+| 🏫 **DGIST** | **[Beomsu Kim](https://scholar.google.com/citations?user=kXKVIAYAAAAJ)** | M.S. | Spring 2026–present |
 | 🏫 **DGIST** | **[Hoyun Kim](https://scholar.google.com/citations?hl=ko&user=xyJ_O5AAAAAJ)** | M.S. | Spring 2026–present |
 
 ## Teaching

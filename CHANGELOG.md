@@ -1,5 +1,9 @@
 # CV revision history
 
+## 2026-12-21 - Student advising
+
+- Linked Beomsu Kim to the Google Scholar profile listed on the [APRL team page](https://team-aprl.github.io/team.html).
+
 ## 2026-12-19 — website service synchronization
 
 - Synchronized academic service and reviewer records from website commit `345d66a937a9`; rebuilt CV PDF and README.
