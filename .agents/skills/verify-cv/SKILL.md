@@ -37,6 +37,13 @@ The first command checks the saved roster against the TeX summary and advising t
 - Keep `Giseop KIM`, `Leader/Director`, `Funded Projects`, approved links, and the approved section order. Update members and aggregate counts together.
 - Add links only where the source supplies a corresponding public resource. TeX URLs must escape `&`, `%`, and `#`; verify the decoded PDF/README destinations. GitHub strips new-tab targets and PDF URI behavior depends on the viewer; do not claim to force new tabs.
 
+## Date-sensitive checklist on every factual revision
+
+1. Compare website and CV sections, including appointments, service and reviewer years, awards, current students, teaching, project end dates and upcoming talks. Check placeholders and open-ended dates against reliable records. Keep confirmed ongoing review assignments separate from invitations and editorial work.
+2. Inspect every temporary publication label against the official final programme, APRL publications and publisher records where available. After a conference ends, remove stale pending wording for confirmed papers and any unused notation. Retain paper IDs, links and authors. A date alone does not prove publication, a DOI or page numbers. For journals verify the publication record separately.
+3. For a temporary publication or talk label, append a TeX comment such as `% review-on: 2027-02-03` on the same single-line entry. Use the day after the event ends or the next evidence check for an undated item. Check from that date in Korea. Resolve the label and remove the comment, or document the reason and next review date if still pending.
+4. Run `python scripts/check_dates.py` and the full verifier. The hourly workflow checks dates separately from service synchronization. Review alerts against current evidence before editing. Confirm that generated Markdown and PDF match the corrected records and contain no obsolete legend or status.
+
 ## Build and publication
 
 Update `main.tex` and any dated evidence/changelog, then run `python scripts/build.py` (or `--date YYYY-MM-DD` for a specified revision). README is generated from the source, including navigation. Keep the existing XeLaTeX/font workflow; use an available toolchain without installing a new one unnecessarily.

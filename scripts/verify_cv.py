@@ -1,6 +1,7 @@
-"""Check dated team evidence, CV counts/advising, and optionally the live public roster."""
+"""Check temporary CV labels, dated team evidence, advising and the optional live roster."""
 import argparse
 from collections import Counter
+from check_dates import verify_dates
 from datetime import date
 from html import unescape
 import json
@@ -75,7 +76,10 @@ def main():
     source = parser.add_mutually_exclusive_group()
     source.add_argument('--live', action='store_true', help='Compare with the current public APRL team page')
     source.add_argument('--html', type=Path, help='Compare with a saved public team page')
+    parser.add_argument('--roster-only', action='store_true', help='Only check roster when dates run in a separate job')
     args = parser.parse_args()
+    if not args.roster_only:
+        verify_dates()
     snapshot = json.loads((ROOT / 'verification/team-roster.json').read_text(encoding='utf-8'))
     counts = verify(snapshot, (ROOT / 'main.tex').read_text(encoding='utf-8'))
     print(f"CV matches evidence reviewed {snapshot['reviewed_on']}: {dict(counts)}; {sum(counts.values())} full-time members excluding the PI")

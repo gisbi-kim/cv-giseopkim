@@ -1,5 +1,10 @@
 # CV revision history
 
+## 2026-12-26 — conference status and recurring checks
+
+- Removed the pending labels for C19 and C18 and the unused legend after checking the [final programme](https://www.isairas-isparo.de/archiv/web/userfiles/isairas-isparo2026/261104_1136_i-SAIRAS_iSpaRo_2026_Final_Programme.html) and [APRL records](https://team-aprl.github.io/publications.html#marslab-isparo-2026) for November 3–6, 2026. Kept both paper links and identifiers.
+- Added dated checks for temporary publication and talk labels to CV verification and the scheduled website synchronization workflow. The next check for the February 2 talk title is February 3, 2027 (KST).
+
 ## 2026-12-26 — reviewer service
 
 - Added ICRA 2021 and 2023, ICCV and VRST 2025, and CVPR 2027 from reviewer correspondence checked on December 26.

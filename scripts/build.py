@@ -289,7 +289,7 @@ On Windows, install the same fonts and TeX tools, then use `python scripts/build
 
 Review `main.pdf` and `README.md`, then commit them together with any source changes. `revision.tex` carries their shared date. `main.pdf` is versioned; only build intermediates are ignored. README is generated and should not be edited independently. Website updates must first be incorporated into the TeX source; this build does not scrape or reverify biographical facts.
 
-For factual updates, follow [AGENTS.md](AGENTS.md) and the repository [CV verification skill](.agents/skills/verify-cv/SKILL.md). Run `python scripts/verify_cv.py` for consistency with the dated team evidence, or `python scripts/verify_cv.py --live` to also compare the current public roster. The [team evidence](verification/team-roster.json) records named members, the review date, and exclusions; it does not update automatically.
+For factual updates, follow [AGENTS.md](AGENTS.md) and the repository [CV verification skill](.agents/skills/verify-cv/SKILL.md). Run `python scripts/verify_cv.py` to check dated publication and talk labels and consistency with the saved team evidence, or `python scripts/verify_cv.py --live` to also compare the current public roster. The [team evidence](verification/team-roster.json) records named members, the review date, and exclusions; it does not update automatically.
 
 | File | Purpose |
 | --- | --- |
@@ -301,11 +301,12 @@ For factual updates, follow [AGENTS.md](AGENTS.md) and the repository [CV verifi
 | [AGENTS.md](AGENTS.md) | Repository maintenance instructions |
 | [.agents/skills/verify-cv/SKILL.md](.agents/skills/verify-cv/SKILL.md) | CV source and verification workflow |
 | [scripts/verify_cv.py](scripts/verify_cv.py) | Team-summary and advising consistency check, with optional live comparison |
+| [scripts/check_dates.py](scripts/check_dates.py) | Korean-time review dates for temporary publication and talk labels |
 | [verification/team-roster.json](verification/team-roster.json) | Dated public roster evidence and counting rules |
 
 ## Sources & versions
 
-The current update uses the author's supplied APRL publications and project records, supplied personal-site records, and the public personal-site data. Sources: [APRL publications](https://team-aprl.github.io/publications.html), [APRL projects](https://team-aprl.github.io/projects.html), and [Giseop KIM](https://gisbi-kim.github.io/). A Korean KIRIA talk title is translated into English for this CV; the original title is recorded in the changelog. Review dates describe the CV revision, while future accepted publications retain “to appear.”
+The current update uses the author's supplied APRL publications and project records, supplied personal-site records, and the public personal-site data. Sources: [APRL publications](https://team-aprl.github.io/publications.html), [APRL projects](https://team-aprl.github.io/projects.html), and [Giseop KIM](https://gisbi-kim.github.io/). A Korean KIRIA talk title is translated into English for this CV; the original title is recorded in the changelog. The revision date covers the latest edits. Temporary publication and talk labels carry a review date in the TeX source. The scheduled workflow checks these dates even when service records are unchanged. A due date calls for evidence review and never establishes publication by itself.
 
 | Version | Status / change |
 | --- | --- |

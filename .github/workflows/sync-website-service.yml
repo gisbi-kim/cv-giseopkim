@@ -1,15 +1,27 @@
 name: Synchronize academic service from website
 on:
+  push:
+    branches: [main]
+    paths: ['main.tex', 'scripts/check_dates.py', 'scripts/test_check_dates.py', '.github/workflows/sync-website-service.yml']
   schedule:
     - cron: '27 * * * *'
   workflow_dispatch:
 permissions:
   contents: write
-concurrency:
-  group: cv-build
-  cancel-in-progress: false
 jobs:
+  check-dates:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 scripts/test_check_dates.py
+      - run: python3 scripts/check_dates.py
   synchronize:
+    if: github.event_name != 'push'
+    concurrency:
+      group: cv-build
+      cancel-in-progress: false
     runs-on: ubuntu-latest
     steps:
       - name: Check out CV
@@ -44,7 +56,8 @@ jobs:
           TZ: Asia/Seoul
         run: |
           python3 scripts/build.py
-          python3 scripts/verify_cv.py
+          # The independent check-dates job reports overdue items even when no rows change.
+          python3 scripts/verify_cv.py --roster-only
           python3 ../website/scripts/sync_reviewers.py --cv . --check
           pdftotext main.pdf /tmp/cv.txt
           test -s /tmp/cv.txt

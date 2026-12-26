@@ -119,7 +119,6 @@ Leader/Director, [Autonomy and Perceptual Robotics Lab (APRL)](https://aprl.dgis
 | ***** | First/co-first author. |
 | **†** | Corresponding author. |
 | **Giseop KIM** | The CV author's name is shown in bold. |
-| *“to appear”* | Accepted paper awaiting publication. |
 
 ### Peer-Reviewed Journal Articles
 
@@ -133,8 +132,8 @@ Leader/Director, [Autonomy and Perceptual Robotics Lab (APRL)](https://aprl.dgis
 
 ### Peer-Reviewed International Conference Papers
 
-- **C19.** ▶ H. Kim<sup>*</sup>, B. Kim, and **Giseop KIM**<sup>†</sup>, “[MarsLab: A Martian Rover Simulator for Planetary Rover Autonomous Navigation,](https://arxiv.org/abs/2609.34702)” *International Conference on Space Robotics (iSpaRo)*, 2026, accepted, to appear.
-- **C18.** ▶ H. Kim<sup>*</sup> and **Giseop KIM**<sup>†</sup>, “[Simulation for Planetary Robotic Perception and Autonomy: A Concise Survey of Recent Capabilities and Gaps,](https://arxiv.org/abs/2609.34743)” *International Conference on Space Robotics (iSpaRo)*, 2026, accepted, to appear.
+- **C19.** ▶ H. Kim<sup>*</sup>, B. Kim, and **Giseop KIM**<sup>†</sup>, “[MarsLab: A Martian Rover Simulator for Planetary Rover Autonomous Navigation,](https://arxiv.org/abs/2609.34702)” *International Conference on Space Robotics (iSpaRo)*, 2026.
+- **C18.** ▶ H. Kim<sup>*</sup> and **Giseop KIM**<sup>†</sup>, “[Simulation for Planetary Robotic Perception and Autonomy: A Concise Survey of Recent Capabilities and Gaps,](https://arxiv.org/abs/2609.34743)” *International Conference on Space Robotics (iSpaRo)*, 2026.
 - **C17.** ▶ Y. Lee<sup>*</sup>, H. Ju, and **Giseop KIM**<sup>†</sup>, “[LT-Mem: Volatility-Aware Spatio-Temporal Memory for Lifelong Scene Understanding,](https://arxiv.org/abs/2608.19059)” *IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)*, 2026. **[Best Paper Award](https://team-aprl.github.io/gallery.html#iros2026-best-paper-award)**.
 - **C16.** ▶ B. Nayak<sup>*</sup>, H. Ju<sup>*</sup>, and **Giseop KIM**<sup>†</sup>, “[Mag4D-SLAM Dataset: A Repeated-Traversal Multi-Modal 4D Geomagnetic Dataset for Localization and Mapping,](https://arxiv.org/abs/2607.21986)” *IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)*, 2026.
 - **C15.** S. Moon<sup>*</sup>, J. Baek, Y. Jeong, D. Chae, **Giseop KIM**, J. Lee, J. Kim<sup>†</sup>, and S. Choi<sup>†</sup>, “[Streaming Dense Voxel Representations for 3D Occupancy Prediction,](https://arxiv.org/abs/2503.22087)” *European Conference on Computer Vision (ECCV)*, 2026.
@@ -294,7 +293,7 @@ On Windows, install the same fonts and TeX tools, then use `python scripts/build
 
 Review `main.pdf` and `README.md`, then commit them together with any source changes. `revision.tex` carries their shared date. `main.pdf` is versioned; only build intermediates are ignored. README is generated and should not be edited independently. Website updates must first be incorporated into the TeX source; this build does not scrape or reverify biographical facts.
 
-For factual updates, follow [AGENTS.md](AGENTS.md) and the repository [CV verification skill](.agents/skills/verify-cv/SKILL.md). Run `python scripts/verify_cv.py` for consistency with the dated team evidence, or `python scripts/verify_cv.py --live` to also compare the current public roster. The [team evidence](verification/team-roster.json) records named members, the review date, and exclusions; it does not update automatically.
+For factual updates, follow [AGENTS.md](AGENTS.md) and the repository [CV verification skill](.agents/skills/verify-cv/SKILL.md). Run `python scripts/verify_cv.py` to check dated publication and talk labels and consistency with the saved team evidence, or `python scripts/verify_cv.py --live` to also compare the current public roster. The [team evidence](verification/team-roster.json) records named members, the review date, and exclusions; it does not update automatically.
 
 | File | Purpose |
 | --- | --- |
@@ -306,11 +305,12 @@ For factual updates, follow [AGENTS.md](AGENTS.md) and the repository [CV verifi
 | [AGENTS.md](AGENTS.md) | Repository maintenance instructions |
 | [.agents/skills/verify-cv/SKILL.md](.agents/skills/verify-cv/SKILL.md) | CV source and verification workflow |
 | [scripts/verify_cv.py](scripts/verify_cv.py) | Team-summary and advising consistency check, with optional live comparison |
+| [scripts/check_dates.py](scripts/check_dates.py) | Korean-time review dates for temporary publication and talk labels |
 | [verification/team-roster.json](verification/team-roster.json) | Dated public roster evidence and counting rules |
 
 ## Sources & versions
 
-The current update uses the author's supplied APRL publications and project records, supplied personal-site records, and the public personal-site data. Sources: [APRL publications](https://team-aprl.github.io/publications.html), [APRL projects](https://team-aprl.github.io/projects.html), and [Giseop KIM](https://gisbi-kim.github.io/). A Korean KIRIA talk title is translated into English for this CV; the original title is recorded in the changelog. Review dates describe the CV revision, while future accepted publications retain “to appear.”
+The current update uses the author's supplied APRL publications and project records, supplied personal-site records, and the public personal-site data. Sources: [APRL publications](https://team-aprl.github.io/publications.html), [APRL projects](https://team-aprl.github.io/projects.html), and [Giseop KIM](https://gisbi-kim.github.io/). A Korean KIRIA talk title is translated into English for this CV; the original title is recorded in the changelog. The revision date covers the latest edits. Temporary publication and talk labels carry a review date in the TeX source. The scheduled workflow checks these dates even when service records are unchanged. A due date calls for evidence review and never establishes publication by itself.
 
 | Version | Status / change |
 | --- | --- |
