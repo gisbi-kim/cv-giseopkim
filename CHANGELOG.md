@@ -1,5 +1,9 @@
 # CV revision history
 
+## 2026-12-26 — ongoing projects
+
+- Matched all ten ongoing projects against [APRL Projects](https://team-aprl.github.io/projects.html) on December 26. Added Regional AX and 4P3S as participant roles and corrected the Spatial-RFM start to August 2026. The CV lists research roles separately from administrative slot accounting.
+
 ## 2026-12-26 — incoming graduate advisees
 
 - Added four Spring 2027 incoming advisees to Graduate Student Advising after checking the group roster and [APRL team page](https://team-aprl.github.io/team.html). Kept the seven current students and one postdoc in the current group count. The verifier checks incoming rows separately.
