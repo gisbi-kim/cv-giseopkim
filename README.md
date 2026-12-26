@@ -9,7 +9,7 @@ Leader/Director, [Autonomy and Perceptual Robotics Lab (APRL)](https://aprl.dgis
 
 [**Download the PDF CV →**](main.pdf) · [Personal Website](https://gisbi-kim.github.io/) · [Lab Website](https://aprl.dgist.ac.kr) · [Lab YouTube](https://www.youtube.com/@APRL-DGIST) · [Google Scholar](https://scholar.google.com/citations?user=9mKOLX8AAAAJ) · [Email](mailto:gsk@dgist.ac.kr)
 
-> **Last updated: 2026-12-21 (Asia/Seoul)**
+> **Last updated: 2026-12-26 (Asia/Seoul)**
 >
 > PDF and Markdown share one source and revision date. Publications include journal articles, regular conference papers, book chapters, archival domestic papers, and dissertations and theses. Preprints and non-archival papers are excluded; workshop awards and organizing roles remain in their respective sections.
 
@@ -54,6 +54,7 @@ Leader/Director, [Autonomy and Perceptual Robotics Lab (APRL)](https://aprl.dgis
 | --- | --- |
 | 2026–present | **Associate Editor (AE)**, [IEEE Robotics and Automation Letters — Localization and Mapping](https://www.ieee-ras.org/publications/ra-l) (RA-L). |
 | 2027 | **Area Chair (AC)**, [Robotics: Science and Systems](https://roboticsconference.org/) (RSS 2027). |
+| 2027 | **Workshop Organizer**, Beyond Observation: World Beliefs and Anticipatory Reasoning for Embodied AI (CVPR 2027). |
 | 2027 | **Workshops & Tutorials Committee Co-Chair**, [IEEE International Conference on Robotics and Automation](https://2027.ieee-icra.org/about/committee/#:~:text=Workshops%20%26%20Tutorials%20Committee) (ICRA 2027). |
 | 2026 | **Workshop Organizer**, [Second Workshop on Human-aware Embodied AI](https://heai-iros26-workshop.github.io/) (IROS 2026). |
 | 2026 | **Workshop Organizer**, [Long-Term Perception for Human-Centric Autonomy (LTP): Towards Undo for the Physical World](https://mit-spark.github.io/Longterm-Perception-WS/) (IROS 2026). |

@@ -1,5 +1,9 @@
 # CV revision history
 
+## 2026-12-26 — CVPR 2027 workshop
+
+- Added the Workshop Organizer role for Beyond Observation: World Beliefs and Anticipatory Reasoning for Embodied AI (CVPR 2027) based on the December 23, 2026 acceptance notice and organizer correspondence.
+
 ## 2026-12-21 - Research directions and student advising
 
 - Updated both research directions and all six topics to match [APRL Research](https://team-aprl.github.io/research.html).
