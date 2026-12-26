@@ -1,5 +1,9 @@
 # CV revision history
 
+## 2026-12-26 — funded project synchronization
+
+- Connected the hourly website workflow to the public [APRL project cards](https://team-aprl.github.io/projects.html). Added Korean-time end-month checks, early completion, renewals and regression tests. Verified ten ongoing and two completed projects.
+
 ## 2026-12-26 — ongoing projects
 
 - Matched all ten ongoing projects against [APRL Projects](https://team-aprl.github.io/projects.html) on December 26. Added Regional AX and 4P3S as participant roles and corrected the Spatial-RFM start to August 2026. The CV lists research roles separately from administrative slot accounting.

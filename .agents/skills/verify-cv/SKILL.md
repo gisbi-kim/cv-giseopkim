@@ -44,6 +44,10 @@ The first command checks the saved roster against the TeX summary and advising t
 3. For a temporary publication or talk label, append a TeX comment such as `% review-on: 2027-02-03` on the same single-line entry. Use the day after the event ends or the next evidence check for an undated item. Check from that date in Korea. Resolve the label and remove the comment, or document the reason and next review date if still pending.
 4. Run `python scripts/check_dates.py` and the full verifier. The hourly workflow checks dates separately from service synchronization. Review alerts against current evidence before editing. Confirm that generated Markdown and PDF match the corrected records and contain no obsolete legend or status.
 
+## Funded projects
+
+Use the current `projects.html` from `team-aprl/team-aprl.github.io` on main. Run `python scripts/sync_projects.py /path/to/projects.html` then repeat with `--check`. The scheduled workflow does this hourly alongside service synchronization. Keep completed projects in the public archive. Explicit completion or the month after the end date in Korea moves a row to Completed Projects. Check extensions against the actual period. Review an unexpected drop in card count before reconciling a removal. Keep confidential projects at the public level of detail.
+
 ## Build and publication
 
 Update `main.tex` and any dated evidence/changelog, then run `python scripts/build.py` (or `--date YYYY-MM-DD` for a specified revision). README is generated from the source, including navigation. Keep the existing XeLaTeX/font workflow; use an available toolchain without installing a new one unnecessarily.

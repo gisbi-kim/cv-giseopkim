@@ -1,4 +1,4 @@
-name: Synchronize academic service from website
+name: Synchronize academic service and APRL projects
 on:
   push:
     branches: [main]
@@ -36,11 +36,29 @@ jobs:
           ref: master
           path: website
           persist-credentials: false
+      - name: Check out public APRL projects
+        uses: actions/checkout@v4
+        with:
+          repository: team-aprl/team-aprl.github.io
+          ref: main
+          path: aprl
+          sparse-checkout: /projects.html
+          sparse-checkout-cone-mode: false
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Test project importer
+        run: |
+          python3 -m pip install beautifulsoup4==4.14.3
+          python3 cv/scripts/test_sync_projects.py
       - name: Synchronize and detect changes
         id: sync
         run: |
           python3 website/scripts/sync_reviewers.py --cv cv
           python3 website/scripts/sync_reviewers.py --cv cv --check
+          python3 cv/scripts/sync_projects.py aprl/projects.html
+          python3 cv/scripts/sync_projects.py aprl/projects.html --check
           if git -C cv diff --quiet -- main.tex; then
             echo 'changed=false' >> "$GITHUB_OUTPUT"
           else
@@ -59,6 +77,7 @@ jobs:
           # The independent check-dates job reports overdue items even when no rows change.
           python3 scripts/verify_cv.py --roster-only
           python3 ../website/scripts/sync_reviewers.py --cv . --check
+          python3 scripts/sync_projects.py ../aprl/projects.html --check
           pdftotext main.pdf /tmp/cv.txt
           test -s /tmp/cv.txt
           git diff --check
@@ -70,8 +89,9 @@ jobs:
           p = Path('CHANGELOG.md')
           text = p.read_text(encoding='utf-8')
           sha = subprocess.check_output(['git', '-C', '../website', 'rev-parse', 'HEAD'], text=True).strip()
+          lab = subprocess.check_output(['git', '-C', '../aprl', 'rev-parse', 'HEAD'], text=True).strip()
           date = datetime.now(ZoneInfo('Asia/Seoul')).date().isoformat()
-          entry = f'\n## {date} — website service synchronization\n\n- Synchronized academic service and reviewer records from website commit `{sha[:12]}`; rebuilt CV PDF and README.\n'
+          entry = f'\n## {date} — website and project synchronization\n\n- Refreshed the CV PDF and README using personal site `{sha[:12]}` for service and reviewers and APRL `{lab[:12]}` for funded projects.\n'
           p.write_text(text.replace('# CV revision history\n', '# CV revision history\n' + entry, 1), encoding='utf-8')
           PY
           git diff --check
@@ -82,5 +102,5 @@ jobs:
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git add main.tex main.pdf README.md revision.tex CHANGELOG.md
-          git commit -m 'Synchronize academic service from website'
+          git commit -m 'Refresh CV from personal site and APRL project records'
           git push origin HEAD:main

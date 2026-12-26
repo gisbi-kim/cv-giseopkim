@@ -282,6 +282,12 @@ PI: Principal Investigator; Co-PI: Co-Principal Investigator; Participant: Parti
 
 ## Build & synchronization
 
+The [hourly workflow](.github/workflows/sync-website-service.yml) imports academic service and reviewer records from the personal site and funded projects from [APRL Projects](https://team-aprl.github.io/projects.html). It rebuilds the PDF and README when the TeX changes. GitHub may delay scheduled runs. Run the workflow manually for an earlier refresh.
+
+A project moves to Completed Projects when APRL marks it completed or the listed end month has passed in Korea. A year-only end covers December. Optional years do not extend a term until APRL changes the base period. Extending a current card restores it to Ongoing Projects. The CV shows research roles without slot accounting. A decrease in card count, invalid dates or missing required fields stops the import for review.
+
+For local project synchronization, install `beautifulsoup4==4.14.3` and run `python scripts/sync_projects.py /path/to/projects.html` before building. Append `--check` to detect drift without editing or `--as-of YYYY-MM-DD` to test a month boundary on a scratch copy. Run `python scripts/test_sync_projects.py` for regression tests.
+
 [main.tex](main.tex) is the active CV source. It preserves the black-and-white July 23, 2026 design recovered from the author's Dropbox CV folder and matching Google Drive PDF. Edit this source, then regenerate the PDF and README together:
 
 ```sh
