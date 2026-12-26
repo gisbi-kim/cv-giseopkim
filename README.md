@@ -182,6 +182,10 @@ Leader/Director, [Autonomy and Perceptual Robotics Lab (APRL)](https://aprl.dgis
 | 🏫 **DGIST** | **[Doyeon Kim](https://scholar.google.com/citations?user=W9zGnr0AAAAJ&hl=en)** | Ph.D. | Spring 2026–present |
 | 🏫 **DGIST** | **[Beomsu Kim](https://scholar.google.com/citations?user=kXKVIAYAAAAJ)** | M.S. | Spring 2026–present |
 | 🏫 **DGIST** | **[Hoyun Kim](https://scholar.google.com/citations?hl=ko&user=xyJ_O5AAAAAJ)** | M.S. | Spring 2026–present |
+| 🏫 **DGIST** | **Ayun Lee** | Integrated B.S./M.S. | Spring 2027 (incoming) |
+| 🏫 **DGIST** | **Hyunwoo Kim** | M.S. | Spring 2027 (incoming) |
+| 🏫 **DGIST** | **Yunseo Cho** | M.S. | Spring 2027 (incoming) |
+| 🏫 **DGIST** | **Kangtae Lee** | M.S. | Spring 2027 (incoming) |
 
 ## Teaching
 

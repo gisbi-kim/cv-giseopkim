@@ -18,7 +18,7 @@ Record the review date, source URL, named entries, and counting rules in `verifi
 
 ## Team counting
 
-Count named members in Current Lab Members / Full-time Researchers. Exclude the PI, incoming/prospective placeholders, open positions, interns, UGRP participants, alumni, and collaborators from this total. Count integrated M.S./Ph.D. students once within doctoral researchers, not again as M.S. students. The advising table contains graduate students, not the postdoc.
+Count named members in Current Lab Members / Full-time Researchers. Exclude the PI, incoming/prospective placeholders, open positions, interns, UGRP participants, alumni, and collaborators from this total. Count integrated M.S./Ph.D. students once within doctoral researchers, not again as M.S. students. The advising table includes current students and confirmed incoming advisees. Exclude the postdoc. Keep incoming names, degree types and start terms under `incoming` in the snapshot and mark their periods as incoming in the CV. Public placeholders alone do not establish identities. At the start of the term, verify enrollment before moving anyone into current counts. Never publish contact details.
 
 Run from the repository root:
 

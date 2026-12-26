@@ -1,5 +1,9 @@
 # CV revision history
 
+## 2026-12-26 — incoming graduate advisees
+
+- Added four Spring 2027 incoming advisees to Graduate Student Advising after checking the group roster and [APRL team page](https://team-aprl.github.io/team.html). Kept the seven current students and one postdoc in the current group count. The verifier checks incoming rows separately.
+
 ## 2026-12-26 — name styling
 
 - Standardized the author's name as Giseop Kim throughout the CV, PDF metadata and generated README at the author's request. Retained bold emphasis in publication lists.

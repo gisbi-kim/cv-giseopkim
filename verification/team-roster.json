@@ -1,5 +1,5 @@
 {
-  "reviewed_on": "2026-10-06",
+  "reviewed_on": "2026-12-26",
   "source_url": "https://team-aprl.github.io/team.html",
   "source_section": "Current Lab Members / Full-time Researchers",
   "counting_rule": "Named current full-time members excluding the PI. Integrated MS/PhD students count once as doctoral researchers. Incoming/prospective placeholders, open positions, interns, UGRP, alumni, and collaborators are excluded.",
@@ -13,5 +13,11 @@
     {"name": "Beomsu Kim", "category": "ms", "start": "Spring 2026"},
     {"name": "Hoyun Kim", "category": "ms", "start": "Spring 2026"}
   ],
-  "excluded_placeholders": ["Incoming Student (MS student, 2027S-)", "Prospective Student (In discussion, 2027S-)"]
+  "incoming_rule": "Confirmed incoming advisees are listed separately from current members. Names, degrees and start terms were checked against the group roster and public team page where available. Two public incoming cards remain unnamed.",
+  "incoming": [
+    {"name": "Ayun Lee", "category": "bsms", "start": "Spring 2027"},
+    {"name": "Hyunwoo Kim", "category": "ms", "start": "Spring 2027"},
+    {"name": "Yunseo Cho", "category": "ms", "start": "Spring 2027"},
+    {"name": "Kangtae Lee", "category": "ms", "start": "Spring 2027"}
+  ]
 }

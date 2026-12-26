@@ -11,7 +11,7 @@ from urllib.request import Request, urlopen
 
 ROOT = Path(__file__).resolve().parents[1]
 NUMBERS = {1: 'one', 2: 'two', 3: 'three', 4: 'four', 5: 'five', 6: 'six', 7: 'seven', 8: 'eight'}
-DEGREES = {'integrated': 'Integrated M.S./Ph.D.', 'phd': 'Ph.D.', 'ms': 'M.S.'}
+DEGREES = {'bsms': 'Integrated B.S./M.S.', 'integrated': 'Integrated M.S./Ph.D.', 'phd': 'Ph.D.', 'ms': 'M.S.'}
 
 
 def plain(text):
@@ -44,7 +44,8 @@ def public_roster(html):
 def verify(snapshot, tex):
     date.fromisoformat(snapshot['reviewed_on'])
     entries = snapshot['members']
-    names = [entry['name'] for entry in entries]
+    incoming = snapshot['incoming']
+    names = [entry['name'] for entry in entries + incoming]
     if len(set(names)) != len(names):
         raise ValueError('Duplicate roster names')
     counts = Counter(entry['category'] for entry in entries)
@@ -63,9 +64,13 @@ def verify(snapshot, tex):
         match = re.match(r'\\talkbadge\{DGIST\}\s*&\s*\\textbf\{(?:\\href\{[^}]+\}\{([^}]+)\}|([^}]+))\}\s*&\s*([^&]+)&\s*(.*?)\s*\\\\', line)
         if match:
             name = match[1] or match[2]
+            if name in actual:
+                raise ValueError(f'Duplicate advising row for {name}')
             actual[name] = (match[3].strip(), match[4].strip())
     expected_students = {entry['name']: (DEGREES[entry['category']], entry['start'] + '--present')
                          for entry in entries if entry['category'] in DEGREES}
+    for student in incoming:
+        expected_students[student['name']] = (DEGREES[student['category']], student['start'] + ' (incoming)')
     if actual != expected_students:
         raise ValueError('Graduate advising names, degrees, or terms disagree with evidence')
     return counts
@@ -93,7 +98,7 @@ def main():
         current = public_roster(html)
         if current != sorted(snapshot['members'], key=lambda entry: entry['name']):
             raise ValueError('Public roster differs from saved evidence; review source before updating:\n' + json.dumps(current, indent=2))
-        print('Public named roster matches saved evidence; incoming/prospective placeholders excluded')
+        print('Current public roster matches saved evidence. Incoming rows checked separately against the dated snapshot.')
 
 
 if __name__ == '__main__':
