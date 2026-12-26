@@ -45,7 +45,7 @@ def inline(text):
         if cmd in ('%', '&', '_', '#', '$'):
             out.append(cmd)
         elif cmd == 'me':
-            out.append('**Giseop KIM**')
+            out.append('**Giseop Kim**')
         elif cmd == 'first':
             out.append('<sup>*</sup>')
         elif cmd == 'corr':
@@ -247,7 +247,7 @@ def make_readme(updated):
     sections = re.findall(r'\\section\{([^}]+)\}', body)
     toc = ' · '.join(f'[{name}](#{name.lower().replace(" ", "-")})' for name in sections)
     header = f'''<!-- Generated from main.tex by scripts/build.py. Edit the TeX source. -->
-# Giseop KIM
+# Giseop Kim
 
 **Assistant Professor**
 
@@ -306,7 +306,7 @@ For factual updates, follow [AGENTS.md](AGENTS.md) and the repository [CV verifi
 
 ## Sources & versions
 
-The current update uses the author's supplied APRL publications and project records, supplied personal-site records, and the public personal-site data. Sources: [APRL publications](https://team-aprl.github.io/publications.html), [APRL projects](https://team-aprl.github.io/projects.html), and [Giseop KIM](https://gisbi-kim.github.io/). A Korean KIRIA talk title is translated into English for this CV; the original title is recorded in the changelog. The revision date covers the latest edits. Temporary publication and talk labels carry a review date in the TeX source. The scheduled workflow checks these dates even when service records are unchanged. A due date calls for evidence review and never establishes publication by itself.
+The current update uses the author's supplied APRL publications and project records, supplied personal-site records, and the public personal-site data. Sources: [APRL publications](https://team-aprl.github.io/publications.html), [APRL projects](https://team-aprl.github.io/projects.html), and [Giseop Kim](https://gisbi-kim.github.io/). A Korean KIRIA talk title is translated into English for this CV; the original title is recorded in the changelog. The revision date covers the latest edits. Temporary publication and talk labels carry a review date in the TeX source. The scheduled workflow checks these dates even when service records are unchanged. A due date calls for evidence review and never establishes publication by itself.
 
 | Version | Status / change |
 | --- | --- |

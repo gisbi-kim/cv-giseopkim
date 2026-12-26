@@ -1,5 +1,9 @@
 # CV revision history
 
+## 2026-12-26 — name styling
+
+- Standardized the author's name as Giseop Kim throughout the CV, PDF metadata and generated README at the author's request. Retained bold emphasis in publication lists.
+
 ## 2026-12-26 — conference status and recurring checks
 
 - Removed the pending labels for C19 and C18 and the unused legend after checking the [final programme](https://www.isairas-isparo.de/archiv/web/userfiles/isairas-isparo2026/261104_1136_i-SAIRAS_iSpaRo_2026_Final_Programme.html) and [APRL records](https://team-aprl.github.io/publications.html#marslab-isparo-2026) for November 3–6, 2026. Kept both paper links and identifiers.
