@@ -1,5 +1,11 @@
 # CV revision history
 
+## 2026-12-26 — reviewer service
+
+- Added ICRA 2021 and 2023, ICCV and VRST 2025, and CVPR 2027 from reviewer correspondence checked on December 26.
+- Added T-RO 2025 and 2027, T-RL 2026 and 2027, and Intelligent Service Robotics 2025 and 2026 from review records. RA-L 2027 was confirmed by the CV owner. Years include ongoing accepted assignments with 2027 deadlines.
+
+
 ## 2026-12-26 — CVPR 2027 workshop
 
 - Added the Workshop Organizer role for Beyond Observation: World Beliefs and Anticipatory Reasoning for Embodied AI (CVPR 2027) based on the December 23, 2026 acceptance notice and organizer correspondence.

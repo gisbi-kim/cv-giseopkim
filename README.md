@@ -72,10 +72,11 @@ Leader/Director, [Autonomy and Perceptual Robotics Lab (APRL)](https://aprl.dgis
 
 | Date / period | Details |
 | --- | --- |
-| 2024, 2026, 2027 | IEEE International Conference on Robotics and Automation (ICRA). |
+| 2021, 2023, 2024, 2026, 2027 | IEEE International Conference on Robotics and Automation (ICRA). |
 | 2023, 2024, 2025, 2026 | IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS). |
 | 2024, 2025, 2026 | Robotics: Science and Systems (RSS). |
-| 2025, 2026 | IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR). |
+| 2025, 2026, 2027 | IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR). |
+| 2025 | IEEE/CVF International Conference on Computer Vision (ICCV). |
 | 2026 | European Conference on Computer Vision (ECCV). |
 | 2026 | IEEE/CVF Winter Conference on Applications of Computer Vision (WACV). |
 | 2026 | Conference on Neural Information Processing Systems (NeurIPS), Evaluations and Datasets Track. |
@@ -84,16 +85,19 @@ Leader/Director, [Autonomy and Perceptual Robotics Lab (APRL)](https://aprl.dgis
 | 2026 | International Conference on Control, Automation and Systems (ICCAS). |
 | 2023, 2025 | International Conference on Ubiquitous Robots (UR). |
 | 2026 | International Conference on Space Robotics (iSpaRo). |
+| 2025 | ACM Symposium on Virtual Reality Software and Technology (VRST). |
 
 ### Journal Reviewer
 
 | Date / period | Details |
 | --- | --- |
-| 2023, 2024, 2026 | IEEE Transactions on Robotics (T-RO). |
-| 2023, 2024, 2025, 2026 | IEEE Robotics and Automation Letters (RA-L). |
+| 2023, 2024, 2025, 2026, 2027 | IEEE Transactions on Robotics (T-RO). |
+| 2023, 2024, 2025, 2026, 2027 | IEEE Robotics and Automation Letters (RA-L). |
+| 2026, 2027 | IEEE Transactions on Robot Learning (T-RL). |
 | 2026 | The International Journal of Robotics Research (IJRR). |
 | 2025 | IEEE Transactions on Aerospace and Electronic Systems. |
 | 2024 | Advanced Robotics. |
+| 2025, 2026 | Intelligent Service Robotics. |
 
 ## Honors and Awards
 
